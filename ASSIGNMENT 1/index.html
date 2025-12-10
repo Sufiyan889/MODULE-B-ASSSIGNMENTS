@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">📱 Mobile Shop</h1>
+
+<div class="container">
+
+    <select id="mobilebox" onchange="choosemodel()">
+        <option value="">Select Brand</option>
+    </select>
+
+    <select id="modelbox">
+        <option value="">Select Model</option>
+    </select>
+
+    <button onclick="data()">Search</button>
+
+    <div id="info-container"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

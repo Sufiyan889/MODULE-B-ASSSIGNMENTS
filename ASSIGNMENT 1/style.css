@@ -1,0 +1,66 @@
+body{
+    background: #0f0f0f;
+    font-family: Arial;
+    color: white;
+}
+
+.title{
+    text-align: center;
+    font-size: 45px;
+    margin-top: 20px;
+    text-shadow: 0 0 10px aqua;
+}
+
+.container{
+    width: 450px;
+    margin: auto;
+    margin-top: 30px;
+    padding: 20px;
+    background: #1a1a1a;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #00ffff50;
+    animation: fadeIn 1s ease;
+}
+
+select, button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: none;
+    background: #222;
+    color: aqua;
+    font-size: 16px;
+    transition: 0.4s;
+}
+
+button{
+    background: #00ffff40;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover{
+    background: aqua;
+    color: black;
+    transform: scale(1.05);
+}
+
+#info{
+    margin-top: 20px;
+    padding: 15px;
+    background: #222;
+    border-radius: 10px;
+    display: none;
+    animation: slideUp 0.7s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: scale(0.7);}
+    to {opacity: 1; transform: scale(1);}
+}
+
+@keyframes slideUp{
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
