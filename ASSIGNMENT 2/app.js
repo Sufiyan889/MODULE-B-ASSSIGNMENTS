@@ -11,7 +11,6 @@ let exp1 = ((4 + 5) && "abc" || false + "test")*(a-- || --a) || (false && (++a +
 // ANSWER ----
 // exp1 = NaN
 // a = 5
-console.log(exp1);
 
 
 
@@ -20,7 +19,7 @@ let exp2 = 10 * ("foo" && 5 + (++a) || "bar") && (false + "test") || 0 && true;
 // 10*11 = 110
 // (false + "test") || 0 && true = falsetest
 
-// // ANSWERS ----
+// // ANSWER ----
 // exp2 = falsetest
 
 
@@ -33,7 +32,7 @@ let exp3 = 3 + (a-- || "start") * 4 &&(--a +"value")* (1 + 2) + "result";
 // (1 + 2) + "result" = 3result
 // 4value * 3result = NaN
 
-// ANSWERS
+// ANSWE
 // exp3 = NaN
 
 
@@ -44,7 +43,7 @@ let exp4 = "hello" * (++a + true) || (2 + 3 * "abc") * (0 + 1) + "xyz" && 0;
 // (0 + 1) + "xyz" && 0 = 0
 // NaN * 0 = NaN
 
-// ANSWERS ----
+// ANSWER ----
 // exp4 = NaN
 
 
@@ -52,7 +51,7 @@ let exp4 = "hello" * (++a + true) || (2 + 3 * "abc") * (0 + 1) + "xyz" && 0;
 let exp5 = (true || (0 + 1) * "test" && 4) || (false && 3 + "value") * a-- + 2;
 // (true || (0 + 1) * "test" && 4) = true
 
-// ANSWERS ----
+// ANSWER ----
 // exp5 = true
 
 
@@ -69,7 +68,7 @@ let exp7 = ("foo" + 5) * (++a + true) || 2 * 3 + (true + 2) || "result";
 // ("foo" + 5) * (++a + true) = NaN
 // 2 * 3 + (true + 2) || "result" = 9
 
-// ANSWERS ----
+// ANSWER ----
 // exp7 = 9
 
 
